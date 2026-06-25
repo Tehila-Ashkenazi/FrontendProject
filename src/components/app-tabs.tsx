@@ -27,6 +27,15 @@ export default function AppTabs() {
           renderingMode="template"
         />
       </NativeTabs.Trigger>
+      {/* 🌟 טאב 3 החדש שלנו: הגדרות פרופיל 🌟 */}
+      <NativeTabs.Trigger name="settings">
+        <NativeTabs.Trigger.Label>settings</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon
+          // שמתי זמנית את האייקון של explore, אם יש לך settings.png בתיקייה תוכלי להחליף את השם שלו כאן
+          src={require('@/assets/images/tabIcons/explore.png')} 
+          renderingMode="template"
+        />
+      </NativeTabs.Trigger>
     </NativeTabs>
   );
 }

@@ -10,6 +10,7 @@ const DURATION = 600;
 export function AnimatedSplashOverlay() {
   const [visible, setVisible] = useState(true);
 
+  if (typeof window !== 'undefined') return null; // לא על Web
   if (!visible) return null;
 
   const splashKeyframe = new Keyframe({
